@@ -1,0 +1,36 @@
+API de Videos
+
+GET    /api/videos          → traer todos los videos (para la grilla del portfolio)
+GET    /api/videos/:id      → traer un video específico (para el modal)
+POST   /api/videos          → crear un video (admin)
+PUT    /api/videos/:id      → editar un video (admin)
+DELETE /api/videos/:id      → eliminar un video (admin)
+
+
+API de About Me
+
+GET  /api/about              → traer todo (bio + foto)
+PUT  /api/about/bio          → editar solo la descripción
+PUT  /api/about/image        → editar solo la imagen
+POST /api/about              → insertar la imagen
+
+
+API de Social Lins
+
+GET    /api/social          → traer todas las redes
+POST   /api/social          → agregar una red (admin)
+PUT    /api/social/:id      → editar una red (admin)
+DELETE /api/social/:id      → eliminar una red (admin)
+
+
+API de Bank de Imagenes
+
+GET    /api/bank-img        → traer todas las imágenes
+POST   /api/bank-img        → subir una imagen (admin)
+DELETE /api/bank-img/:id    → eliminar una imagen (admin)
+
+
+API de Whatsapp
+
+GET    /api/wpp             → traer número y mensaje
+PUT    /api/wpp             → editar número y mensaje (admin)

@@ -1,0 +1,41 @@
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 35px 55px;
+}
+
+a {
+  font-family: 'fuenteGuasa';
+  font-weight: 100;
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+  align-self: flex-end;
+  margin-top: 10px;
+  margin-right: 3px;
+}
+
+a:hover {
+    transform: scale(1.05);
+    color: rgb(255, 255, 255, 0,5);
+    transition: all 0.4s ease-in-out;
+}
+
+.imagen {
+    width: 43px;
+    align-self: flex-end;
+    margin-top: 20px;
+    margin-left: 8px;
+}
+
+.imagen:hover {
+    transform: scale(1.02);
+    color: rgb(255, 255, 255, 0,5);
+    cursor: pointer;
+    transition: all 0.5s ease-in-out;
+}
+
+.navdiv {
+    display: flex;
+    gap: 30px;
+}
